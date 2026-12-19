@@ -1,6 +1,10 @@
-![Draco](./cover.svg)
+[![Draco All Characters Ride](./cover.svg)](https://gamebanana.com/mods/737767)
 
-# 全角色骑乘 · Draco
+# [Draco All Characters Ride](https://gamebanana.com/mods/737767)
+
+[acan](https://gamebanana.com/members/6058547) · [全部作品 / All mods](https://github.com/Acanddd/NTE-Mods)
+
+[![Draco All Characters Ride](https://images.gamebanana.com/img/ss/mods/6aeff3c534b7d.jpg)](https://gamebanana.com/mods/737767)
 
 让所有可用角色骑上 Draco，按体型调整坐姿和四肢位置。  
 Ride Draco with any playable character, with poses tailored to different builds.
@@ -9,7 +13,7 @@ Ride Draco with any playable character, with poses tailored to different builds.
 
 | 平台 / Platform | 包版本 / Build | 玩家包 / Player ZIP |
 | :--- | :--- | :--- |
-| [GameBanana ↗](https://gamebanana.com/dl/1940026) | 1.5.3b | `draco_allcharacters_ride_v153b.zip` |
+| [GameBanana ↗](https://gamebanana.com/mods/737767) | 1.5.3b | `draco_allcharacters_ride_v153b.zip` |
 | [GitHub ↗](https://github.com/Acanddd/Draco-AllCharacters-Ride/releases/download/v1.5.3b/Draco_AllCharacters_Ride_v1.5.3b.zip) | 1.5.3b | `Draco_AllCharacters_Ride_v1.5.3b.zip` |
 
 [发布说明与 SHA-256 校验 / Release notes and checksums](https://github.com/Acanddd/Draco-AllCharacters-Ride/releases/tag/v1.5.3b)
@@ -36,6 +40,6 @@ Include your region, game version, ZIP name and steps to reproduce.
 ---
 
 **[全部作品 / All NTE Mods ↗](https://github.com/Acanddd/NTE-Mods)**  
-[Ride Together](https://github.com/Acanddd/RideTogether) · [Taycan Elyms](https://github.com/Acanddd/Taycan-Elyms) · [Tinsley as Linko](https://github.com/Acanddd/Tinsley-As-Linko) · [Spyder Roof](https://github.com/Acanddd/918-Spyder-Roof)
+[Ride Together | 载具同乘](https://gamebanana.com/mods/740639) · [Taycan Elyms Livery | 曳尔沐涂装](https://gamebanana.com/mods/737088) · [Tinsley As Linko | 汀思黎替换灵可](https://gamebanana.com/mods/757419) · [Remove 918 Spyder Roof Fade](https://gamebanana.com/mods/743445)
 
 <sub>Neverness to Everness · Unofficial fan mod · 游戏资源权利归各自权利人所有。All game assets belong to their respective owners.</sub>
