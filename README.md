@@ -10,6 +10,9 @@ Ride Draco with any playable character, with poses tailored to different builds.
 | 平台 / Platform | 包版本 / Build | 玩家包 / Player ZIP |
 | :--- | :--- | :--- |
 | [GameBanana ↗](https://gamebanana.com/dl/1940026) | 1.5.3b | `draco_allcharacters_ride_v153b.zip` |
+| [GitHub ↗](https://github.com/Acanddd/Draco-AllCharacters-Ride/releases/download/v1.5.3b/Draco_AllCharacters_Ride_v1.5.3b.zip) | 1.5.3b | `Draco_AllCharacters_Ride_v1.5.3b.zip` |
+
+[发布说明与 SHA-256 校验 / Release notes and checksums](https://github.com/Acanddd/Draco-AllCharacters-Ride/releases/tag/v1.5.3b)
 
 按文件名选择附件。页面版本号可能与包名不同。  
 Match the filename above when the page version differs.
@@ -32,7 +35,7 @@ Include your region, game version, ZIP name and steps to reproduce.
 
 ---
 
-**More from Acanddd**  
-[Ride Together](https://gamebanana.com/dl/1940040) · [Taycan Elyms](https://gamebanana.com/dl/1940032) · [Tinsley as Linko](https://gamebanana.com/dl/1940031) · [Spyder Roof](https://gamebanana.com/dl/1941540)
+**[全部作品 / All NTE Mods ↗](https://github.com/Acanddd/NTE-Mods)**  
+[Ride Together](https://github.com/Acanddd/RideTogether) · [Taycan Elyms](https://github.com/Acanddd/Taycan-Elyms) · [Tinsley as Linko](https://github.com/Acanddd/Tinsley-As-Linko) · [Spyder Roof](https://github.com/Acanddd/918-Spyder-Roof)
 
 <sub>Neverness to Everness · Unofficial fan mod · 游戏资源权利归各自权利人所有。All game assets belong to their respective owners.</sub>
