@@ -1,25 +1,25 @@
-[![Draco All Characters Ride](./cover.svg)](https://gamebanana.com/mods/737767)
+[![Draco All Characters Ride](./acan-skyline.svg)](https://gamebanana.com/mods/737767)
 
-# [Draco All Characters Ride](https://gamebanana.com/mods/737767)
+## [Draco All Characters Ride](https://gamebanana.com/mods/737767)
 
-[acan](https://gamebanana.com/members/6058547) · [全部作品 / All mods](https://github.com/Acanddd/NTE-Mods)
+**[↓ 下载 / Download · 1.5.3b](https://github.com/Acanddd/Draco-AllCharacters-Ride/releases/download/v1.5.3b/Draco_AllCharacters_Ride_v1.5.3b.zip)**　 ·　[GameBanana](https://gamebanana.com/mods/737767)　 ·　[发行说明 / Release notes](https://github.com/Acanddd/Draco-AllCharacters-Ride/releases/tag/v1.5.3b)
 
 [![Draco All Characters Ride](https://images.gamebanana.com/img/ss/mods/6aeff3c534b7d.jpg)](https://gamebanana.com/mods/737767)
 
 让所有可用角色骑上 Draco，按体型调整坐姿和四肢位置。  
 Ride Draco with any playable character, with poses tailored to different builds.
 
-## 下载 / Downloads
+<details>
+<summary>文件名与校验 / Files and checksums</summary>
 
-| 平台 / Platform | 包版本 / Build | 玩家包 / Player ZIP |
+| 平台 / Platform | 版本 / Build | 玩家包 / Player ZIP |
 | :--- | :--- | :--- |
 | [GameBanana ↗](https://gamebanana.com/mods/737767) | 1.5.3b | `draco_allcharacters_ride_v153b.zip` |
 | [GitHub ↗](https://github.com/Acanddd/Draco-AllCharacters-Ride/releases/download/v1.5.3b/Draco_AllCharacters_Ride_v1.5.3b.zip) | 1.5.3b | `Draco_AllCharacters_Ride_v1.5.3b.zip` |
 
-[发布说明与 SHA-256 校验 / Release notes and checksums](https://github.com/Acanddd/Draco-AllCharacters-Ride/releases/tag/v1.5.3b)
+[SHA-256](https://github.com/Acanddd/Draco-AllCharacters-Ride/releases/download/v1.5.3b/SHA256SUMS.txt) · [acan](https://gamebanana.com/members/6058547)
 
-按文件名选择附件。页面版本号可能与包名不同。  
-Match the filename above when the page version differs.
+</details>
 
 ## 安装 / Installation
 
