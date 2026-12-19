@@ -9,8 +9,7 @@ Ride Draco with any playable character, with poses tailored to different builds.
 
 | 平台 / Platform | 包版本 / Build | 玩家包 / Player ZIP |
 | :--- | :--- | :--- |
-| [GameBanana ↗](https://gamebanana.com/mods/737767) | 1.5.3b | `draco_allcharacters_ride_v153b.zip` |
-| [GitHub · Archive ↗](https://github.com/Acanddd/Draco-AllCharacters-Ride/releases/tag/v1.5.2) | 1.5.2 | `Draco_AllCharacters_Ride_v1.5.2.zip` |
+| [GameBanana ↗](https://gamebanana.com/dl/1940026) | 1.5.3b | `draco_allcharacters_ride_v153b.zip` |
 
 按文件名选择附件。页面版本号可能与包名不同。  
 Match the filename above when the page version differs.
@@ -34,6 +33,6 @@ Include your region, game version, ZIP name and steps to reproduce.
 ---
 
 **More from Acanddd**  
-[Ride Together](https://gamebanana.com/mods/740639) · [Taycan Elyms](https://gamebanana.com/mods/737088) · [Tinsley as Linko](https://gamebanana.com/mods/757419) · [918 Martini](https://gamebanana.com/mods/736927) · [Spyder Roof](https://gamebanana.com/mods/743445)
+[Ride Together](https://gamebanana.com/dl/1940040) · [Taycan Elyms](https://gamebanana.com/dl/1940032) · [Tinsley as Linko](https://gamebanana.com/dl/1940031) · [Spyder Roof](https://gamebanana.com/dl/1941540)
 
 <sub>Neverness to Everness · Unofficial fan mod · 游戏资源权利归各自权利人所有。All game assets belong to their respective owners.</sub>
