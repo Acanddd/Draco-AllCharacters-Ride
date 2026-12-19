@@ -1,24 +1,39 @@
-# Draco All Characters Ride | Draco 全角色骑乘
+![Draco](./cover.svg)
 
-**[Download latest / 下载最新版](https://github.com/Acanddd/Draco-AllCharacters-Ride/releases/latest)** · [All releases / 历史版本](https://github.com/Acanddd/Draco-AllCharacters-Ride/releases)
+# 全角色骑乘 · Draco
 
-Public release archive for the Draco riding mod for Neverness to Everness (NTE). Development is maintained separately.
-《异环》Draco 骑乘 MOD 的公开发布存档，开发资料独立维护。
+让所有可用角色骑上 Draco，按体型调整坐姿和四肢位置。  
+Ride Draco with any playable character, with poses tailored to different builds.
 
-## Current release / 当前版本：1.5.2
+## 下载 / Downloads
 
-Enables character riding on Draco with adapted riding poses. / 支持角色骑乘 Draco，并适配骑乘姿态。
+| 平台 / Platform | 包版本 / Build | 玩家包 / Player ZIP |
+| :--- | :--- | :--- |
+| [GameBanana ↗](https://gamebanana.com/mods/737767) | 1.5.3b | `draco_allcharacters_ride_v153b.zip` |
+| [GitHub · Archive ↗](https://github.com/Acanddd/Draco-AllCharacters-Ride/releases/tag/v1.5.2) | 1.5.2 | `Draco_AllCharacters_Ride_v1.5.2.zip` |
 
-**Player download / 玩家下载：`Draco_AllCharacters_Ride_v1.5.2.zip`**
+按文件名选择附件。页面版本号可能与包名不同。  
+Match the filename above when the page version differs.
 
-## Install / 安装
+## 安装 / Installation
 
-Requires a working game mod resource loading setup. Close the game and launcher, remove the previous Draco mod through your mod manager or remove only its owned files, then extract the ZIP and place the `Draco_AllCharacters_Ride_v1.5.2` folder under `HT/Content/Paks/~mods`. Keep all three `.pak`, `.utoc` and `.ucas` files together. Do not load duplicate Draco versions.
+自定义模型或特殊体型可能轻微穿模。 / Custom models and unusual builds may clip.
 
-需要已配置好的游戏 MOD 资源加载环境。退出游戏和启动器，通过管理器移除旧版 Draco，或仅移除其所属文件；解压 ZIP，将 `Draco_AllCharacters_Ride_v1.5.2` 文件夹放入 `HT/Content/Paks/~mods`。保留配套的 `.pak`、`.utoc`、`.ucas` 三个文件，不要同时加载多个 Draco 版本。
+1. 退出游戏，停用本 Mod 的旧版。  
+   Close the game and disable previous versions of this mod.
+2. 确认已配置资源加载环境。解压玩家包，将配套的 `.pak`、`.utoc`、`.ucas` 一起放入 `HT/Content/Paks/~mods` 下的独立目录。  
+   With mod loading configured, extract the matching three files together into a dedicated folder under the path above.
+3. 卸载时仅移除该目录，保留共享加载器。  
+   To uninstall, remove only that folder. Keep shared loaders.
 
-To uninstall, remove this mod's folder or remove the mod through your manager. Keep unrelated mods and shared loaders.
-卸载时移除本 MOD 文件夹，或通过管理器移除；保留其他 MOD 和共享加载器。
+## 反馈 / Feedback
 
-This archive does not claim compatibility with every client region, outfit or other mod. Game assets remain the property of their respective owners.
-本存档不承诺所有区服、时装及其他 MOD 组合均兼容。游戏资源权利归各自权利人所有。
+[在 GameBanana 留言 / Comment on GameBanana](https://gamebanana.com/mods/737767) · 请附区服、游戏版本、包名及复现步骤。  
+Include your region, game version, ZIP name and steps to reproduce.
+
+---
+
+**More from Acanddd**  
+[Ride Together](https://gamebanana.com/mods/740639) · [Taycan Elyms](https://gamebanana.com/mods/737088) · [Tinsley as Linko](https://gamebanana.com/mods/757419) · [918 Martini](https://gamebanana.com/mods/736927) · [Spyder Roof](https://gamebanana.com/mods/743445)
+
+<sub>Neverness to Everness · Unofficial fan mod · 游戏资源权利归各自权利人所有。All game assets belong to their respective owners.</sub>
